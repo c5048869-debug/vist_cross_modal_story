@@ -1,0 +1,20 @@
+Sample 1 | story_id=40470 | BLEU-2=0.0976
+Prediction: during able able able able able able able got we an our blocked stopped
+Reference:  we ended the day shooting off some fireworks .
+
+Sample 2 | story_id=40471 | BLEU-2=0.0690
+Prediction: during able able able able able able able got we an our blocked stopped
+Reference:  the sunset was amazing that night !
+
+Sample 3 | story_id=40472 | BLEU-2=0.0690
+Prediction: during able able able able able able able got we an our blocked stopped
+Reference:  the sunset afterwards was so beautiful .
+
+Sample 4 | story_id=40473 | BLEU-2=0.0450
+Prediction: during able able able able able able able got we an our blocked stopped
+Reference:  but of course , everyone was most looking forward to setting off the fireworks when the sun went down .
+
+Sample 5 | story_id=40474 | BLEU-2=0.0690
+Prediction: during able able able able able able able got we an our blocked stopped
+Reference:  the view was breathtaking .
+

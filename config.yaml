@@ -1,0 +1,52 @@
+experiment:
+  name: cross_modal_gated_attention_vist
+  seed: 42
+  output_dir: results
+  device: auto
+
+data:
+  # Put your downloaded archives here before running:
+  #   data/raw/SIS-with-labels.tar.gz  (or .tar)
+  #   data/raw/DII-with-labels.tar.gz  (or .tar)
+  raw_dir: data/raw
+  sis_tar: data/raw/SIS-with-labels.tar.gz
+  dii_tar: data/raw/DII-with-labels.tar.gz
+  extract_dir: data/processed
+  image_dir: data/images
+
+  input_steps: 4
+  max_len: 32
+  min_freq: 2
+  image_size: 224
+  download_images: true
+  image_timeout: 12
+
+  # Keep these small for a first Colab run. Increase for final results.
+  max_train_stories: 10
+  max_val_stories: 5
+  max_test_stories: 5
+  prefetch_images: false
+  num_workers: 0
+
+model:
+  # Options: cross_modal, baseline
+  variant: cross_modal
+  embedding_dim: 128
+  latent_dim: 256
+  temporal_hidden_dim: 256
+  decoder_hidden_dim: 256
+  num_heads: 4
+  dropout: 0.2
+  pretrained_cnn: true
+  freeze_cnn: true
+
+train:
+  batch_size: 4
+  epochs: 1
+  lr: 0.0003
+  weight_decay: 0.0001
+  clip_grad_norm: 1.0
+  save_every_epoch: true
+
+generation:
+  max_decode_len: 32
